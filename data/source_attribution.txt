@@ -1,0 +1,17 @@
+Kaggle dataset reference:
+  Hurricanes and Typhoons, 1851-2014
+  NOAA, Kaggle dataset slug: noaa/hurricane-database
+  https://www.kaggle.com/datasets/noaa/hurricane-database
+  Kaggle license shown on dataset page: CC0: Public Domain
+
+Upstream source used to build the bundled CSV:
+  NOAA National Hurricane Center, Atlantic HURDAT2 1851-2025
+  https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2025-092326.txt
+  Downloaded 2026-11-26; records filtered to years 1851-2014 to match the Kaggle dataset period.
+
+Important data scope:
+  HURDAT2 is an expert-reviewed best-track dataset with storm position, status,
+  maximum wind, minimum pressure, and later wind-radii estimates. It does not
+  provide satellite image pixels or cloud-structure descriptors. Wind radius is
+  used as a structural proxy when present.
+
